@@ -136,6 +136,7 @@ export default function LandingPage() {
                     </p>
                   </div>
 
+                  <a href="/guest-demo.html" className="block py-2 text-center text-sm font-medium underline underline-offset-4">Try guest demo</a>
                   {errorMessage && (
                     <div 
                       className={`p-3.5 rounded-[6px] border text-xs text-left leading-relaxed ${
